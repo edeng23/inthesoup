@@ -670,5 +670,17 @@ export const moviesData: MonthlyMovies = {
       posterUrl: "https://a.ltrbxd.com/resized/film-poster/6/2/9/5/4/62954-heartworn-highways-0-600-0-900-crop.jpg?v=b0fd79c6c6",
       date: "2026-12-14",
     },
+    {
+      title: "First Cow",
+      year: "2019",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/4/8/7/1/3/5/487135-first-cow-0-600-0-900-crop.jpg?v=e04cb2aaa3",
+      date: "2026-12-21",
+    },
+    {
+      title: "Mikey and Nicky",
+      year: "1976",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/7/2/1/1/7211-mikey-and-nicky-0-600-0-900-crop.jpg?v=2473a05d8b",
+      date: "2026-12-27",
+    },
   ],
 }
