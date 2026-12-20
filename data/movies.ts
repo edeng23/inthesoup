@@ -76,7 +76,7 @@ export const moviesData: MonthlyMovies = {
     {
       title: "Big Trouble in Little China",
       year: "1986",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/7/76/Big_Trouble_in_Little_China_Film_Poster.jpg?height=500&width=350",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/4/8/1/3/9/48139-big-trouble-in-little-china-0-600-0-900-crop.jpg?v=d798423eb0",
       date: "2024-09-03",
     },
     {
@@ -114,7 +114,7 @@ export const moviesData: MonthlyMovies = {
     {
       title: "Sexy Beast",
       year: "2000",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/9/90/Sexy_beast_ver1.jpg?height=500&width=350",
+      posterUrl: "https://a.ltrbxd.com/resized/sm/upload/0i/uu/90/yq/t1nDiWheu0HlOZA8thaESVCXpHr-0-600-0-900-crop.jpg?v=e8429aa8b3",
       date: "2024-10-15",
     },
     {
@@ -139,9 +139,15 @@ export const moviesData: MonthlyMovies = {
       date: "2024-11-12",
     },
     {
+      title: "M*A*S*H",
+      year: "1970",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/5/1/4/7/3/51473-m-a-s-h-0-600-0-900-crop.jpg?v=058a166ea1",
+      date: "2024-11-10",
+    },
+    {
       title: "El Sur",
       year: "1983",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/0/08/The_South_%28film%29.jpg?height=500&width=350",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/1/7/3/7/1/17371-el-sur-0-600-0-900-crop.jpg?v=3ab10d4979",
       date: "2024-11-19",
     },
     {
@@ -155,7 +161,7 @@ export const moviesData: MonthlyMovies = {
     {
       title: "The Searchers",
       year: "1956",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/SearchersPoster-BillGold.jpg/960px-SearchersPoster-BillGold.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/4/9/8/5/8/49858-the-searchers-0-600-0-900-crop.jpg?v=51443f7735",
       date: "2024-12-03",
     },
     {
@@ -195,7 +201,7 @@ export const moviesData: MonthlyMovies = {
     {
       title: "The Killing of a Chinese Bookie",
       year: "1976",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/commons/c/cc/The_Killing_of_a_Chinese_Bookie_Starring_Ben_Gazzara_%281976_poster_-_Style_A%29.jpg?height=500&width=350",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/3/0/7/0/3/30703-the-killing-of-a-chinese-bookie-0-600-0-900-crop.jpg?v=6346bd7e14",
       date: "2025-02-04",
     },
     {
@@ -279,7 +285,7 @@ export const moviesData: MonthlyMovies = {
     {
       title: "The Fall",
       year: "2006",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/2/26/Fall_ver2.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/4/2/8/2/2/42822-the-fall-0-600-0-900-crop.jpg?v=21978da70d",
       date: "2025-05-13",
     },
     {
@@ -371,7 +377,7 @@ export const moviesData: MonthlyMovies = {
     {
       title: "I'm Still Here",
       year: "2024",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/thumb/0/0a/I%27m_Still_Here_%282024_film%29_poster.jpg/250px-I%27m_Still_Here_%282024_film%29_poster.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/9/0/1/6/7/1/901671-im-still-here-2024-0-600-0-900-crop.jpg?v=62be7ea503",
       date: "2025-09-16",
     },
   ],
@@ -379,13 +385,13 @@ export const moviesData: MonthlyMovies = {
     {
       title: "Don't Look Now",
       year: "1973",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/b/b8/Dont_look_movieposter.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/sm/upload/b1/xg/44/w1/mK1SxllUiyAjtugZg3M64e2CTu3-0-600-0-900-crop.jpg?v=caa512b778",
       date: "2025-10-08",
     },
     {
       title: "The Dead Zone",
       year: "1983",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/7/78/The_Dead_Zone.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/4/5/3/9/8/45398-the-dead-zone-0-600-0-900-crop.jpg?v=cf22060b20",
       date: "2025-10-14",
     },
   ],
@@ -393,19 +399,19 @@ export const moviesData: MonthlyMovies = {
     {
       title: "Arizona Dream",
       year: "1993",
-      posterUrl: "https://cdn11.bigcommerce.com/s-yzgoj/products/2924758/images/5908280/MOVIF4612__94010.1679562923.500.659.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/4/5/6/5/9/45659-arizona-dream-0-600-0-900-crop.jpg?v=9b4ed3cc60",
       date: "2025-11-04",
     },
     {
       title: "Fireworks",
       year: "1997",
-      posterUrl: "https://cdn11.bigcommerce.com/s-yzgoj/images/stencil/1280x1280/products/82238/4864277/apip4u5wg__28914.1625726506.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/sm/upload/n0/te/h9/v7/55EBBrHskI3WzmAwGJwGXiSoHBH-0-600-0-900-crop.jpg?v=c32f2fc0dd",
       date: "2025-11-11",
     },
     {
       title: "The Man Who Fell to Earth",
       year: "1976",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/c/c4/Man_who_fell_to_earth_ver1.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/5/1/1/7/8/51178-the-man-who-fell-to-earth-0-600-0-900-crop.jpg?v=10276eb0e2",
       date: "2025-11-18",
     },
     {
@@ -443,7 +449,7 @@ export const moviesData: MonthlyMovies = {
     {
       title: "It's Such a Beautiful Day",
       year: "2012",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/a/ab/It%27s_Such_A_Beautiful_Day_Poster.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/sm/upload/on/mj/ou/k4/such%20a%20beautiful-0-600-0-900-crop.jpg?v=70d7c20455",
       date: "2025-12-29",
     },
   ],
@@ -555,7 +561,7 @@ export const moviesData: MonthlyMovies = {
     {
       title: "Face/Off",
       year: "1997",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/1/1c/FaceOff_poster.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/5/1/3/9/8/51398-face-off-0-600-0-900-crop.jpg?v=d5e85f6afa",
       date: "2026-07-14",
     },
     {
@@ -615,19 +621,19 @@ export const moviesData: MonthlyMovies = {
     {
       title: "Network",
       year: "1976",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/e/e3/Network_%281976_poster%29.png",
+      posterUrl: "https://a.ltrbxd.com/resized/sm/upload/lr/v7/b3/mr/2W1xPQldNjJmFgqLllpUi6XRRCs-0-600-0-900-crop.jpg?v=1aff06d731",
       date: "2026-10-05",
     },
     {
       title: "My Son, My Son, What Have Ye Done",
       year: "2009",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/f/fa/My_Son%2C_My_Son%2C_What_Have_Ye_Done.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/2/1/1/3/6/21136-my-son-my-son-what-have-ye-done-0-600-0-900-crop.jpg?v=03eac04cd0",
       date: "2026-10-12",
     },
     {
       title: "First Reformed",
       year: "2017",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/8/84/First_Reformed.png",
+      posterUrl: "https://a.ltrbxd.com/resized/sm/upload/25/z1/3z/xn/8HKA3Hwf8jQWy8TCYWr7C8Wft23-0-600-0-900-crop.jpg?v=79051e4cf2",
       date: "2026-10-19",
     },
   ],
@@ -635,27 +641,33 @@ export const moviesData: MonthlyMovies = {
     {
       title: "Coffee and Cigarettes",
       year: "2003",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/8/8d/Coffee_and_Cigarettes_movie.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/5/1/2/6/9/51269-coffee-and-cigarettes-0-600-0-900-crop.jpg?v=b4120db348",
       date: "2026-11-02",
     },
     {
       title: "Cure",
       year: "1997",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/b/bc/Cureposter.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/2/8/1/9/5/28195-cure-0-600-0-900-crop.jpg?v=74a48c4849",
       date: "2026-11-16",
     },
     {
       title: "California Split",
       year: "1974",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/8/8d/California_split.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/3/0/6/9/9/30699-california-split-0-600-0-900-crop.jpg?v=1bbc00d2e6",
       date: "2026-11-23",
+    },
+    {
+      title: "You Can See Everything",
+      year: "2026",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74",
+      date: "2026-11-30",
     },
   ],
   "2026-12": [
     {
       title: "Heartworn Highways",
       year: "1976",
-      posterUrl: "https://upload.wikimedia.org/wikipedia/en/b/b3/Heartworn_Highways_FilmPoster.jpeg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/6/2/9/5/4/62954-heartworn-highways-0-600-0-900-crop.jpg?v=b0fd79c6c6",
       date: "2026-12-14",
     },
   ],
