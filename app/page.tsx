@@ -14,7 +14,6 @@ import {
 } from "@/lib/screenings"
 import Grain from "@/components/Grain"
 import PosterMaker from "@/components/PosterMaker"
-import HundredSoups from "@/components/HundredSoups"
 
 const VELVET = "#0D0707"
 const GOLD = "#E7C27D"
@@ -67,8 +66,6 @@ export default function InTheSoup() {
         </div>
 
         <StandeesMobile />
-
-        <HundredSoups />
 
         {/* Programme controls -------------------------------------------- */}
         <div className="mt-10 flex items-center justify-center gap-8 sm:mt-14">
@@ -358,10 +355,12 @@ function Ticket({ film, index }: { film: Screening; index: number }) {
 
         {/* Stub */}
         <div className="relative flex flex-1 flex-col justify-between p-4 sm:p-7">
+          {film.no === 100 && <HundredthStamp />}
+
           {/* Box-office stamp, struck across the empty middle of the stub */}
           <div
             aria-hidden
-            className="pointer-events-none absolute right-6 top-1/2 hidden -translate-y-1/2 rotate-[-14deg] sm:block"
+            className={`pointer-events-none absolute right-6 top-1/2 -translate-y-1/2 rotate-[-14deg] ${film.no === 100 ? "hidden" : "hidden sm:block"}`}
             style={{
               border: "2px solid #8E2B1B",
               color: "#8E2B1B",
@@ -428,6 +427,46 @@ function Ticket({ film, index }: { film: Screening; index: number }) {
         </div>
       </div>
     </motion.article>
+  )
+}
+
+/**
+ * Soup number 100, marked the way the box office would have done it: one
+ * rubber stamp, inked unevenly and struck a little crooked.
+ */
+const INK_NOISE =
+  "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.035 0.06' numOctaves='3' seed='11'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3 2.35'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>\"), url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='1' seed='3'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -4 3.2'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>\")"
+
+function HundredthStamp() {
+  return (
+    <div
+      aria-label="Soup number 100"
+      className="pointer-events-none absolute bottom-[4.6rem] right-3 rotate-[-9deg] sm:bottom-auto sm:right-8 sm:top-1/2 sm:-translate-y-[58%]"
+      style={{
+        color: "#9B2418",
+        border: "3px solid currentColor",
+        outline: "1px solid currentColor",
+        outlineOffset: "3px",
+        borderRadius: "3px",
+        padding: "0.15rem 0.7rem 0.3rem",
+        opacity: 0.82,
+        mixBlendMode: "multiply",
+        maskImage: INK_NOISE,
+        WebkitMaskImage: INK_NOISE,
+        maskComposite: "intersect",
+        WebkitMaskComposite: "source-in",
+      }}
+    >
+      <div className="text-center font-[family-name:var(--font-display)] text-[10px] tracking-[0.5em] sm:text-xs">
+        SOUP NO.
+      </div>
+      <div
+        className="text-center font-[family-name:var(--font-display)] leading-[0.85]"
+        style={{ fontSize: "clamp(2.6rem, 7vw, 4.2rem)" }}
+      >
+        100
+      </div>
+    </div>
   )
 }
 
