@@ -608,7 +608,7 @@ export const moviesData: MonthlyMovies = {
       title: "Portrait of a Lady on Fire",
       year: "2019",
       posterUrl: "https://a.ltrbxd.com/resized/film-poster/4/6/0/8/3/0/460830-portrait-of-a-lady-on-fire-0-1000-0-1500-crop.jpg?v=79b0f67aa9",
-      date: "2026-09-28",
+      date: "2026-09-30",
     },
   ],
   "2026-10": [
@@ -630,11 +630,33 @@ export const moviesData: MonthlyMovies = {
       posterUrl: "https://upload.wikimedia.org/wikipedia/en/8/84/First_Reformed.png",
       date: "2026-10-19",
     },
+  ],
+  "2026-11": [
+    {
+      title: "Coffee and Cigarettes",
+      year: "2003",
+      posterUrl: "https://upload.wikimedia.org/wikipedia/en/8/8d/Coffee_and_Cigarettes_movie.jpg",
+      date: "2026-11-02",
+    },
     {
       title: "Cure",
       year: "1997",
       posterUrl: "https://upload.wikimedia.org/wikipedia/en/b/bc/Cureposter.jpg",
-      date: "2026-10-26",
+      date: "2026-11-16",
+    },
+    {
+      title: "California Split",
+      year: "1974",
+      posterUrl: "https://upload.wikimedia.org/wikipedia/en/8/8d/California_split.jpg",
+      date: "2026-11-23",
+    },
+  ],
+  "2026-12": [
+    {
+      title: "Heartworn Highways",
+      year: "1976",
+      posterUrl: "https://upload.wikimedia.org/wikipedia/en/b/b3/Heartworn_Highways_FilmPoster.jpeg",
+      date: "2026-12-14",
     },
   ],
 }
