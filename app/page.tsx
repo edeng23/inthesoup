@@ -14,6 +14,7 @@ import {
 } from "@/lib/screenings"
 import Grain from "@/components/Grain"
 import PosterMaker from "@/components/PosterMaker"
+import HundredSoups from "@/components/HundredSoups"
 
 const VELVET = "#0D0707"
 const GOLD = "#E7C27D"
@@ -66,6 +67,8 @@ export default function InTheSoup() {
         </div>
 
         <StandeesMobile />
+
+        <HundredSoups />
 
         {/* Programme controls -------------------------------------------- */}
         <div className="mt-10 flex items-center justify-center gap-8 sm:mt-14">

@@ -409,12 +409,6 @@ export const moviesData: MonthlyMovies = {
       date: "2025-11-11",
     },
     {
-      title: "The Man Who Fell to Earth",
-      year: "1976",
-      posterUrl: "https://a.ltrbxd.com/resized/film-poster/5/1/1/7/8/51178-the-man-who-fell-to-earth-0-600-0-900-crop.jpg?v=10276eb0e2",
-      date: "2025-11-18",
-    },
-    {
       title: "The Celebration",
       year: "1998",
       posterUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsRZ0cUdtIN3dujanpbZEswKGEcTuQDNaO4H9udC4NokqYK76W3hrYfPcadsjGsDaezopw&s=10",
