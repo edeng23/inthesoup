@@ -40,7 +40,7 @@ export const moviesData: MonthlyMovies = {
     {
       title: "Hearts of Darkness: A Filmmaker's Apocalypse",
       year: "1991",
-      posterUrl: "https://resizing.flixster.com/qWss7ban-ICNgr2y2rM4AQ8at2Y=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Y0OGU5YWYzLTU1MzMtNGU4My1hYzEwLWUxZjU4MGJkZGYwYi5qcGc=",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/4/9/2/6/7/49267-hearts-of-darkness-a-filmmaker-s-apocalypse-0-600-0-900-crop.jpg?v=5b73dec0f7",
       date: "2024-07-23",
     },
     {
@@ -291,7 +291,7 @@ export const moviesData: MonthlyMovies = {
     {
       title: "Tokyo!",
       year: "2008",
-      posterUrl: "https://resizing.flixster.com/D2Dkf2k2sX4IX8bcvVYYflQjGms=/fit-in/705x460/v2/https://resizing.flixster.com/LzxtMnakV6f5Y1CuT_oGY5CWaTU=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzVlY2ZkYzYyLTgyZDQtNDZkOC1hYzA0LTA5YzEwZjQ1ZGI2ZC53ZWJw",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/4/7/4/9/0/47490-tokyo--0-600-0-900-crop.jpg?v=b8dc5a85a3",
       date: "2025-05-20",
     }
   ],
@@ -313,7 +313,7 @@ export const moviesData: MonthlyMovies = {
     {
       title: "The Night of the Hunter",
       year: "1955",
-      posterUrl: "https://resizing.flixster.com/UFhzh9uesKzQER-1bUqxfD7PrEk=/fit-in/352x330/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p4360_v_v9_ab.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/4/9/8/6/0/49860-the-night-of-the-hunter-0-600-0-900-crop.jpg?v=23fb657323",
       date: "2025-07-01",
     },
     {
@@ -425,13 +425,13 @@ export const moviesData: MonthlyMovies = {
     {
       title: "Night on Earth",
       year: "1991",
-      posterUrl: "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p55159_p_v10_ad.jpg",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/5/1/7/2/3/51723-night-on-earth-0-600-0-900-crop.jpg?v=b2c1cfb249",
       date: "2025-12-01",
     },
     {
       title: "Didi",
       year: "2024",
-      posterUrl: "https://resizing.flixster.com/z_9x0PalzILuvvYXrgaC2UBqWRU=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2RhNjdjZWE3LTBhZTYtNDA3Zi1iZjgzLWFjZDMzY2NiMzU2Mi5qcGc=",
+      posterUrl: "https://a.ltrbxd.com/resized/film-poster/1/0/4/5/1/1/5/1045115-didi--0-600-0-900-crop.jpg?v=e65b2443a7",
       date: "2025-12-08",
     },
     {
